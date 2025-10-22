@@ -64,8 +64,10 @@ REPORT_FILTER_TEST_CASES: list[tuple[ReportName, ReportFilters]] = [
 	("Delayed Item Report", {"based_on": "Delivery Note"}),
 	("Stock Ageing", {"range": "30, 60, 90", "_optional": True}),
 	("Stock Ledger Invariant Check", {"warehouse": "_Test Warehouse - _TC", "item": "_Test Item"}),
+	("FIFO Queue vs Qty After Transaction Comparison", {}),
 	("FIFO Queue vs Qty After Transaction Comparison", {"warehouse": "_Test Warehouse - _TC"}),
-	("FIFO Queue vs Qty After Transaction Comparison", {"item_group": "All Item Groups"}),
+	("FIFO Queue vs Qty After Transaction Comparison", {"item_group": "_Test Item Group"}),
+	("FIFO Queue vs Qty After Transaction Comparison", {"item_code": "_Test Item"}),
 ]
 
 OPTIONAL_FILTERS = {
